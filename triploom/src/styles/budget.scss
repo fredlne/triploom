@@ -1,0 +1,300 @@
+.trip-detail-tabs {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 6px;
+  background: #e8e3d5;
+  border-radius: 14px;
+  padding: 5px;
+  margin: 0 0 24px;
+
+  button {
+    background: transparent;
+    border: 0;
+    border-radius: 10px;
+    padding: 12px 4px;
+    font-size: .9rem;
+    font-weight: 700;
+    color: #36513d;
+
+    &.active {
+      background: #395a43;
+      color: #fffdf7;
+    }
+  }
+}
+
+.budget-page {
+  display: grid;
+  gap: 16px;
+  min-width: 0;
+
+  .section-heading {
+    margin-bottom: 0;
+  }
+
+  .budget-panel > h3 {
+    margin-bottom: 5px;
+  }
+
+  section > .budget-record {
+    margin-top: 10px;
+  }
+
+  h3, strong, b {
+    overflow-wrap: anywhere;
+  }
+}
+
+.budget-summary {
+  display: grid;
+  gap: 10px;
+  padding: 24px;
+  border-radius: 18px;
+  color: #fffdf7;
+  background: #233b2e;
+
+  > strong {
+    font-size: clamp(1.75rem, 7vw, 2.8rem);
+    font-variant-numeric: tabular-nums;
+    line-height: 1.2;
+  }
+
+  small {
+    color: #e0e4d1;
+  }
+
+  b {
+    display: block;
+    margin-top: 2px;
+    font-size: 1.1rem;
+  }
+}
+
+.budget-two {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0,1fr));
+  gap: 10px;
+  align-items: stretch;
+
+  > * {
+    min-width: 0;
+  }
+}
+
+.budget-panel {
+  display: grid;
+  gap: 10px;
+  min-width: 0;
+  border: 1px solid #dfd6c6;
+  background: white;
+  border-radius: 14px;
+  padding: 16px;
+}
+
+.budget-warning {
+  color: #a44c32;
+}
+
+.budget-positive {
+  color: #395a43;
+}
+
+.budget-alert {
+  border-radius: 10px;
+  padding: 12px;
+  border: 1px solid #f2cfbd;
+  background: #fdf0e8;
+  color: #a04d37;
+  font-size: .88rem;
+  font-weight: 700;
+}
+
+.budget-progress {
+  height: 8px;
+  border-radius: 8px;
+  overflow: hidden;
+  background: #ffffff30;
+
+  i {
+    display: block;
+    background: #c4ccac;
+    height: 100%;
+    border-radius: inherit;
+  }
+
+  &.light {
+    background: #eae9dc;
+
+    i {
+      background: #6d8469;
+    }
+  }
+}
+
+.budget-inline {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.budget-member {
+  display: flex;
+  align-items: flex-end;
+  gap: 8px;
+
+  input, .budget-grow {
+    flex: 1;
+    min-width: 0;
+  }
+
+  label {
+    display: grid;
+    gap: 5px;
+    font-size: .83rem;
+  }
+}
+
+.budget-report-row {
+  display: grid;
+  gap: 6px;
+}
+
+.budget-filters {
+  margin-top: 10px;
+  margin-bottom: 10px;
+}
+
+.budget-record-actions {
+  display: flex;
+  justify-content: flex-end;
+  flex-wrap: wrap;
+  gap: 5px;
+
+  .secondary, .plain {
+    padding: 7px 10px;
+    font-size: .82rem;
+  }
+}
+
+.budget-breakdown {
+  display: grid;
+  gap: 8px;
+  margin: 0;
+
+  > div {
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+  }
+
+  dt {
+    color: #746354;
+    font-size: .85rem;
+  }
+
+  dd {
+    margin: 0;
+    font-weight: 600;
+    text-align: right;
+  }
+}
+
+.money-fields {
+  display: grid;
+  gap: 12px;
+
+  .plain {
+    font-size: .8rem;
+    border: 1px solid #dfd6c6;
+  }
+}
+
+.budget-conversion {
+  display: grid;
+  background: #eae9dc;
+  border-radius: 11px;
+  padding: 12px;
+  gap: 4px;
+
+  strong {
+    font-size: 1.4rem;
+    color: #36513d;
+  }
+}
+
+.budget-participants {
+  min-width: 0;
+  margin: 0;
+  padding: 10px;
+  border: 1px solid #dfd6c6;
+  border-radius: 10px;
+
+  legend {
+    font-size: .85rem;
+    font-weight: 600;
+  }
+}
+
+.budget-modal {
+  .budget-checkbox {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-weight: 500;
+    padding: 5px 0;
+
+    input {
+      width: 18px;
+      height: 18px;
+      flex-shrink: 0;
+      accent-color: #395a43;
+    }
+  }
+
+  input, select, textarea {
+    max-width: 100%;
+  }
+}
+
+@media (max-width: 720px) {
+  .budget-summary {
+    padding: 18px;
+  }
+
+  .budget-panel {
+    padding: 12px;
+  }
+
+  .budget-two > button {
+    padding: 11px 6px;
+    font-size: .83rem;
+  }
+
+  .budget-modal {
+    padding: 18px;
+  }
+}
+
+.budget-detail-report {
+  border-top: 1px solid #dfd6c6;
+  padding-top: 10px;
+
+  summary {
+    cursor: pointer;
+    color: #36513d;
+    font-weight: 700;
+    padding-bottom: 5px;
+  }
+
+  > div {
+    padding: 6px 0;
+  }
+}
+
+.budget-currency-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 4px 12px;
+}
